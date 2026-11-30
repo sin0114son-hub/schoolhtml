@@ -40,3 +40,13 @@ HTML, CSS, JavaScript를 활용한 웹 개발 실습 프로젝트입니다.
 
 \- JavaScript 기능 구현 진행 중
 
+
+
+\## Git 실습
+
+\- 브랜치 생성 및 관리
+
+\- Pull Request 생성
+
+\- Merge를 통한 브랜치 병합
+
