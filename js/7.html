@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="result"></div>
+    <script>
+        /*
+        xhttp= new XMLHttpRequest();
+        xhttp.open("get","/js/book.json");
+        //book.json은 text파일, 응답받는 타입은 json으로 설정해서 요류
+        xhttp.responseType="text";
+        xhttp.send();
+        xhttp.onreadystatechange=function(){
+            console.log(xhttp.responseText);
+        }*/
+
+        /*
+        curl -X POST "https://api.exaone.ai/v1/chat/completions" 
+        -H "Authorization: Bearer sk-MIKsVc68_gGGpo9Y0gOrs-auAIWHKoAwZLmIuZWGBks" 
+        -H "Content-Type: application/json" 
+        -d '{"model": "k-exaone_v2.5", "messages": [{"role": "system","content":"당신은 간결하고 정확하게 답변하는 기술 어시스턴트입니다. 답변시 한글로 답변"},
+        {"role": "user","content": "ajax통신에 대해 설명해 주세요. 100자 이내 답변"}], 
+        "max_tokens": 2048, 
+        "temperature": 0.7 }'
+        */
+        //보낼 객체 데이터
+        const body={"model": "k-exaone_v2.5", "messages": [{"role": "system","content":"당신은 간결하고 정확하게 답변하는 기술 어시스턴트입니다. 답변시 한글로 답변"},
+        {"role": "user","content": "ajax통신에 대해 설명해 주세요. 100자 이내 답변"}], 
+        "max_tokens": 2048, 
+        "temperature": 0.7 };
+
+        
+        apikey="sk-MIKsVc68_gGGpo9Y0gOrs-auAIWHKoAwZLmIuZWGBks";
+        xhttp= new XMLHttpRequest();
+        xhttp.open("POST","http://127.0.0.1:3000/api/chat", true);
+        //xhttp.setRequestHeader("Authorization",'Bearer $(apikey)')
+            xhttp.setRequestHeader("Content-Type","application/json")
+        //xhttp.responseType="text";
+        xhttp.send(JSON.stringify(body));
+        xhttp.onload=function(){
+            console.log(xhttp.status);
+            console.log(xhttp.responseText);
+
+            const data = JSON.parse(xhttp.responseText);
+
+            console.log();
+            //문자열로 전달받은 json 은 객체로 변환해야 접근이 편하다
+            obj=JSON.parse(xhttp.responseText); //parse 함수는 객체로 변경되는 역할을 하며 접근성의 편의를 어쩌구
+            console.log(obj.choices[0]["massage"]["content"]);
+            console.log(obj.choices[0].message.content);
+            //사용자가 활용할 수 있도록 사용
+            //document.getElementById("result").innerText=obj.choices[0].message.content;
+
+            //body안에는 아무것도 없는 상태에서 있는 상태로 변환
+            //객체 새로고침되는 경우 const로 변경하지 못하게 변수처리해야함.
+            const body=document.querySelector("body");
+            div=document.createElement("div");
+            div.innerText=obj.choices[0].message.content.trim();
+            div.style.border="5px solid gray";
+            div.style.borderradius="10px";
+            body.appendChild(div);
+        }
+        /*
+        xhttp.onreadystatechange=function(){
+            console.log(xhttp.responseText);
+        }*/
+    </script>
+</body>
+</html>

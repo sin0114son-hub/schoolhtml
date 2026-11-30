@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Contact</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #e3e3e9;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+
+        .header {
+            background-color: #494556;
+            color: white;
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+        }
+
+        /* 입력 영역 */
+        .container {
+            padding: 20px 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        /* 아이콘과 입력 상자 정렬 */
+        .inputbox {
+            display: flex;
+            align-items: center;
+            background-color: white;
+            padding: 12px;
+            gap: 15px;
+        }
+
+        .inputbox i {
+            font-size: 22px;
+            width: 25px;
+            text-align: center;
+        }
+
+        .inputbox input {
+            width: 100%;
+            border: none;
+            outline: none;
+            font-size: 17px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 10px;
+            padding: 15px;
+            margin-top: auto;
+        }
+
+        .buttons button {
+            width: 50%;
+            padding: 12px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        .cancel {
+            background-color: #b5b5b5;
+            color: black;
+        }
+
+        .save {
+            background-color: #7055e8;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <i class="fa-solid fa-arrow-left"></i>
+        Add Contact
+    </header>
+
+    <div class="container">
+
+        <div class="inputbox">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" id="name" placeholder="Name">
+        </div>
+
+        <div class="inputbox">
+            <i class="fa-solid fa-phone"></i>
+            <input type="tel" id="tel" placeholder="Phone Number">
+        </div>
+
+        <div class="inputbox">
+            <i class="fa-solid fa-envelope"></i>
+            <input type="email" id="email" placeholder="Email">
+        </div>
+
+        <div class="inputbox">
+            <i class="fa-solid fa-location-dot"></i>
+            <input type="text" id="address" placeholder="Address">
+        </div>
+
+    </div>
+
+    <div class="buttons">
+        <button class="cancel" onclick="cancel()">Cancel</button>
+        <button class="save" onclick="save()">Save</button>
+    </div>
+
+    <script>
+
+        function cancel(){
+            location.href = "phonebooklist_for_xml.html";
+        }
+
+        function save(){
+
+            const name = document.querySelector("#name").value;
+            const tel = document.querySelector("#tel").value;
+            const email = document.querySelector("#email").value;
+            const address = document.querySelector("#address").value;
+
+            if(name.trim() === "" || tel.trim() === ""){
+                alert("이름과 전화번호를 입력하세요.");
+                return;
+            }
+
+            const person = {
+                id: Date.now().toString(),
+                name: name,
+                tel: tel,
+                email: email,
+                address: address,
+                img: "images.jpeg"
+            };
+
+            console.log(person);
+
+            alert("입력한 연락처 정보를 확인했습니다.");
+        }
+
+    </script>
+
+</body>
+</html>

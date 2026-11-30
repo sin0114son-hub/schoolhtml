@@ -1,0 +1,146 @@
+body{
+    background-color: gainsboro;
+}
+.header{
+    background-color: aqua;
+}
+
+.main{
+    background-color: white;
+}
+
+.footer{
+    background-color: beige;
+}
+.footer > p:nth-child(1){margin-top:0}
+
+html, body{
+        min-height: 100%;
+}
+
+body{
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+}
+
+.main {
+   flex: 1;
+}
+
+/* header설정 */
+    .navbar{
+            display: flex;
+            justify-content: space-between;
+        }
+        .menu-bar{
+            display: none;
+        }
+        .navbar_menu{
+            list-style: none;
+            padding:0;
+            display: flex;
+            gap:10px;
+        }
+        .navbar_icon{
+            list-style: none;
+            padding:0;
+            display: flex;
+            gap:10px;
+        }
+            .navbar_logo{
+            display: flex;
+            align-items: center;  /* 아래의 태그를 세로 중앙정렬*/
+            justify-content: center; /* 아래의 태그를 가로 중앙정렬*/
+            width: 30%;
+            justify-content: left;
+        }
+        /* font관련 속성은 상속이 일어남. 하지만 a 태그를 별도 처리*/
+        .navbar{
+            color:white;
+            background: rgb(5, 5, 75);
+        }
+        /* a태그는 text가 상속되지 않으며 별도로 설정해야한다. a:link, a:puple, a:visit */
+        a{
+            color:white;
+            padding:12px 8px;
+            
+        }
+        body{
+            margin:0 auto;
+        }
+        .fa-accusoft{
+            font-size: 50px;
+        }
+        .navbar_menu > li{
+            padding:12px 8px;
+        }
+        .navbar_icon{
+            align-items: center;
+            width: 30%;
+            justify-content: right;
+        }
+
+        .navbar_menu > li:hover{
+            background-color: white;
+            color:rgb(5, 5, 75);
+            border-radius: 10px;
+        }
+
+        /*main설정 */
+        .main{
+            width: 50%;
+            margin: 0 auto;
+            position: relative;
+            height: 100vh;
+        }
+        .main_loginwrap{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+        }
+        /* footer설정 */
+        .footer{
+            color:white;
+            background: rgb(5, 5, 75);
+            text-align: center;
+            font-size: 12px;
+        }
+
+        /* 로그인페이지설정 */
+        #wrap{
+            background-color: rgba(104, 101, 101, 0.5);
+            border-radius: 10px;
+            width: 100%;
+            padding-top:10px;
+            padding-left:10px;
+        }
+        #wrap>h3{color:rgba(234, 59, 234, 1)}
+        .loginbox{
+            list-style: none;
+            padding:0;
+        }
+
+        .loginbox>li:nth-child(1)>input{
+            width: 93%;
+            height:30px;
+            background-color: gainsboro;
+            border-radius: 5px;
+        }
+
+        .loginbox input[type="password"]{
+            width: 93%;
+            height:30px;
+            background-color: gainsboro;
+            border-radius: 5px;
+        }
+        .loginbox>li{
+            padding-bottom: 10px;
+        }
+        .loginbox input[type="submit"]{
+            width: 95%;
+            height:30px;
+            background-color: rgba(120, 9, 120,0.5);
+            border-radius: 5px;
+            color:white;
+        }

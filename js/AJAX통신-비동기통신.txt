@@ -1,0 +1,24 @@
+AJAX통신-비동기통신(*******)
+사용자하는 함수의 종류가 다양
+최초비동기 통신객체로 만들어진 객체
+XMLHttpRequest
+
+변수명을 정할 때는 내마음대로......
+const xhttp=new XMLHttpRequest();
+
+const형변수는 처음 초기할 때 입력되고 
+이후 변경이 되지 않는 속성
+
+객체(*)변수는 속성과 함수를 접근할 수있다.
+xhttp.open() -함수
+xhttp.send() -함수
+xhttp.onreadystatechange -변수
+
+exaone key: sk-MIKsVc68_gGGpo9Y0gOrs-auAIWHKoAwZLmIuZWGBks
+
+
+curl -X POST "https://api.exaone.ai/v1/chat/completions" -H "Authorization: Bearer sk-MIKsVc68_gGGpo9Y0gOrs-auAIWHKoAwZLmIuZWGBks" -H "Content-Type: application/json" -d '{"model": "k-exaone_v2.5", "messages": [{"role": "system","content":"당신은 간결하고 정확하게 답변하는 기술 어시스턴트입니다. 답변시 한글로 답변"},{"role": "user","content": "ajax통신에 대해 설명해 주세요. 100자 이내 답변"}], "max_tokens": 2048, "temperature": 0.7 }'
+curl -X POST "https://api.exaone.ai/v1/chat/completions" ^
+-H "Authorization: Bearer sk-MIKsVc68_gGGpo9Y0gOrs-auAIWHKoAwZLmIuZWGBks" ^
+-H "Content-Type: application/json" ^
+-d "{\"model\":\"k-exaone_v2.5\",\"messages\":[{\"role\":\"system\",\"content\":\"당신은 간결하고 정확하게 답변하는 기술 어시스턴트입니다. 한글로 답변하세요.\"},{\"role\":\"user\",\"content\":\"AJAX 통신에 대해 설명해 주세요. 100자 이내 답변\"}],\"max_tokens\":2048,\"temperature\":0.7}"

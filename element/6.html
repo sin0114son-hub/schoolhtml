@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <legend>검색</legend>
+        <div>
+            <label>검색</label>
+            <input type="text" id="search">
+            <input type="button" value="찾기">
+        </div>
+        <div>
+        <ul id="display">
+            <li></li>   
+        </ul>
+        </div>
+    </fieldset>
+</body>
+<script>
+    const data=["사과", "바나나", "오렌지", "망고", "사과 주스", "바나나주스"];
+    //입력창에 검색값을 입력하고 엔터를 누를 때 키보드를 다운할 때
+    //엔터를 누른다는 의미는 키보드를 실시간 확인하면서 enter를 키를 확인한다는 의미
+    document.querySelector("input[type='text']").addEventListener("keydown", function(e){
+        if(e.key ==="Enter") {
+            //실제 작업을 처리하는 부분 ------------------------
+            //데이값을 필터하고 필터한결과를 변수에 저장
+            search=document.getElementById("search").value;//검색값
+            result=data.filter(item=>item.includes(search));//결과를 배열로 받은것(반복처리)
+            //특정위치에 리스트로 화면에 표현한다.
+            const display=document.getElementById("display");
+            display.innerHTML=""; //새로받은 결과가 누적이 아니면 초기화가 반드시 필요
+            for(i=0;i<result; i++){
+                let li = document.createElement("li");
+                li.textContent=result[i];
+                display.appendChild(li);
+            }
+        }
+    });
+
+    //추가적으로 구현할 사항:: 사용자가 편리하게 사용할 수 있도록 UX기능을 확인하고 처리
+    //예를 들어 검색후 엔터를 치면, 검색내용은 지워진다
+    //검색결과가 없을경우 검색내용이 없습니다. 라는 메세지를 추가
+</script>
+</html>

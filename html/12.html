@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>동현 페이지</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        *{box-sizing: border-box};
+        i{
+            font-size: 30px;
+            color: greenyellow;
+        }
+        a{
+            font-size: 25px;
+            color: rgb(5, 5, 4);
+        }
+        body {
+            margin:0;
+        }
+
+
+        .menu {
+            border-bottom: 2px solid rgb(234, 234, 234);
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 10px;
+            list-style: none;
+            margin: 0;
+            padding: 0 100px;
+        }
+        .menu2 {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 20px;
+            list-style: none;
+            margin: 0 0 0 auto;
+            padding: 0px 50px;
+        }
+        .menu3{
+            background-color: royalblue;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            margin: 0;
+            padding: 0;
+        }
+        .li {
+            font-size: 15px;
+            white-space: nowrap;
+            padding: 5px 0;
+            color: rgb(128, 116, 116);
+            cursor: pointer;
+        }
+        li:hover {
+            color: royalblue;
+        }
+        .li1 {
+            font-size: 15px;
+            white-space: nowrap;
+            padding: 5px 0px;
+            color: gray;
+            cursor: pointer;
+        }
+        .p{
+            white-space: nowrap;
+            padding: 15px 0px;
+            color: rgb(239, 239, 239);
+            cursor: pointer;
+        }
+        .logo {
+            padding: 0 100px;
+        }
+        .logo img {
+            width: 300px;
+            max-width: 100%;
+            height: auto;
+            margin: 0;
+            padding: 0;
+        }
+
+        input{
+            border: 1px solid black;
+            width: 300px;
+            height: 40px;
+            border-radius: 40px;
+        }
+
+        .container{
+            display: flex;
+            gap: 10px;
+            flex-wrap:wrap;
+            flex-direction: row;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        .menu5 {
+            background-color: royalblue;
+            display: inline;
+            text-align: left;
+            justify-content: left;
+            margin: 0px;
+            padding: 0 100px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <header class="header">
+        <ul class ="menu">
+            <li class="fa-solid li">마포구청</li>
+            <li class="fa-solid li">보건소</li>
+            <li class="fa-solid li">평생학습포털</li>
+            <li class="fa-solid li">동주민센터</li>
+            <li class="fa-solid li">문화관광</li>
+            <li class="fa-solid li">마포청년정보</li>
+            <li class="fa-solid li">교육의 달</li>
+            <li class="fa-solid li">마포구의회</li>
+            
+            <ul class ="menu2"> 
+                <i class="fa-solid fa-message li1"></i>
+                <li1 class="fa-solid li1">구정소식 문자알림</li1>
+                <li1 class="fa-solid fa-lock li1">로그인</li1>
+                <li1 class="fa-solid fa-user li1">마이페이지</li1>
+                <li1 class="fa-solid fa-globe li1">언어선택</li1>
+            </ul>
+        </ul>
+    </header>
+    <div class="logo">
+        <img src="mapo.png">
+    </div>
+    <main class="main1">
+        <ul class ="menu3">
+            <p class="p">전자민원창구</p>
+            <p class="p">소통과 참여</p>
+            <p class="p">열린행정</p>
+            <p class="p">마포구 소개</p>
+            <p class="p">분야별 정보</p>
+            <p class="p search-box">
+                <input type="text" name="" id="">
+                <a class="fa-solid fa-magnifying-glass"></a>
+            </p>
+        </ul>
+    </main>
+    <div >
+        <ul class="menu5">
+            <h1 class="h1">분야별 정보</h1>
+        </ul>          
+    </div>
+    <div class ="container">
+        <div class ="box">1</div>
+        <div class ="box">2</div>
+        <div class ="box">3</div>
+        <div class ="box">4</div>
+        <div class ="box">5</div>
+        <div class ="box">6</div>
+        <div class ="box">7</div>
+        <div class ="box">8</div>
+    </div>
+
+    <style>
+        .search-box{
+            position: relative;
+        }
+
+        .search-box a{
+            position: absolute;
+            left: 265px;
+            top: 21px;
+        }
+    </style>
+</body>
+</html>

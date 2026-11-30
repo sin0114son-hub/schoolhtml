@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+    
+</script>
+    <style>
+        body{
+            margin:0;
+            
+        }
+        header,footer{
+            height: 100px;
+            background-color: navy;
+            color:white;
+        }
+
+        main{
+            height: 500px;
+            background-color: white;
+        }
+
+        header ul{
+            list-style: none;
+            padding:0;
+            display: flex;
+            justify-content: space-around;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>홈</li>
+                <li>로그인</li>
+                <li>회원가입</li>
+                <li>게시판</li>
+            </ul>
+        </nav>
+    </header>
+    <main>여기에는 네비게이션을 클릭할 화면 위치</main>
+    <footer>홈페이지 정보</footer>
+    <script>
+        // querySelector는 아이디, 클래스, 태그를 선택할 수 있지만 처음 태그만 선택된다.
+        /*
+        li=document.querySelector("header li");
+        console.log(li);
+        */
+
+        //querySelectorAll은 한개 이상의 모든 태그를 배열로 리턴하는 함수
+        lis=document.querySelectorAll("header li");
+        console.log(lis);
+
+        //이벤트 등록
+        //이벤트 등록
+        lis.forEach(element => {
+            element.addEventListener("click", function(e) {
+
+        console.log(element.textContent);
+        console.log(e.target.textContent);
+
+        let page;
+
+        //1. 클릭한 메뉴 확인
+        if(e.target.textContent == "홈"){
+            page = "main.html";
+        }
+        else if(e.target.textContent == "로그인"){
+            page = "login.html";
+        }
+        else if(e.target.textContent == "회원가입"){
+            page = "member.html";
+        }
+        else if(e.target.textContent == "게시판"){
+            page = "board.html";
+        }
+
+        //2. 통신 객체 생성
+        let xhttp = new XMLHttpRequest();
+
+        //3. 통신 설정
+        xhttp.open("GET", page);
+
+        //4. 응답 처리
+        xhttp.onload = function(){
+
+            if(xhttp.status == 200){
+                document.querySelector("main").innerHTML = xhttp.responseText;
+            }
+        };
+
+        //5. 요청 전송
+        xhttp.send();
+    });
+});
+       </script>
+</body>
+</html>

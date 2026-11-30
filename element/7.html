@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html, body, main{height: 100%   ;}
+        article{
+            display: flex;
+            height: 50%;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+        section{
+            width: 30%;
+            height: 30%; /*높이는 최상위로 % 설정이 되어야 그에 맞게 작용*/
+            border: 1px solid black;
+            border-radius: 5px;
+            
+            
+            /*
+            display: flex;
+            justify-content: center;
+            align-items: center;*/
+        }
+    </style>
+</head>
+<body>
+    <header>header</header>
+    <main>
+        <article>
+            <section>
+                <h3>기사내용</h3>
+                <p>기사내용입니다.</p>
+            </section>
+            <section>
+                <h3>기사내용</h3>
+                <p>기사내용입니다.</p>
+            </section>
+            <section>
+                <h3>기사내용</h3>
+                <p>기사내용입니다.</p>
+            </section>
+            <section>
+                <h3>기사내용</h3>
+                <p>기사내용입니다.</p>
+            </section>
+            <section>
+                <h3>기사내용</h3>
+                <p>기사내용입니다.</p>
+            </section>
+        </article>
+
+        <article>
+            <!--
+            input:text#input$*5
+            input[type=text][value=test$]*5
+            -->
+            
+        </article>
+    </main>
+    <footer>footer</footer>
+</body>
+<script>
+    console.log((document.all)); // html내의 태그가 배열로 확인 가능
+    //반복문으로 하나씩 태그를 출력
+    /*
+    for(i=0; i<document.all.length;i++) {
+        console.log(document[i]);
+    }*/
+    //여러가지의 반복문 (i를 1씩증가, forEach, for in, for of)
+    //HTMLAllCollection배열은 forEach 함수를 지원하지 안흠
+   /*document.all.forEach(Element =>{
+        console.log(Element);
+    })*/
+
+    //번호를 리턴   
+    /*for(let index in document.all){
+    console.log(index);
+    }*/
+    //of는 element를 반환
+    /*for(let element of document.all){
+    console.log(element);
+    }*/
+
+    /*console.log(document.all.item(0));
+    for(let index in document.all){
+        console.log(document.all.item(index));
+    }*/
+
+    const h3list=document.getElementByIdTagName("h3");
+    console.log(h3list);
+    for(i=0;i<h3list.length;i++){
+        console.log(h3list[i].textContent);
+    }
+
+    //querySelectorAll는 forEach를 지원
+    console.log(document.querySelectorAll("input"));
+    document.querySelector("input").forEach(element => {
+        console.log(element.style.backgroundColor='yellow');
+    })
+</script>
+</html>

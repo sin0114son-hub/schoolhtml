@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<phonebooks>
+    <phonebook>
+        <id>1</id>
+        <name>홍길동</name>
+        <tel>078 5432 8505</tel>
+        <email>Shane@gmail.com</email>
+        <address>USA</address>
+        <img>images.jpeg</img>
+    </phonebook>
+
+    <phonebook>
+        <id>2</id>
+        <name>김민수</name>
+        <tel>077 4252 4778</tel>
+        <email>Flores@gmail.com</email>
+        <address>USA</address>
+        <img>images.jpeg</img>
+    </phonebook>
+    <phonebook>
+        <id>3</id>
+        <name>김진수</name>
+        <tel>077 4252 4778</tel>
+        <email>Flores@gmail.com</email>
+        <address>USA</address>
+        <img>images.jpeg</img>
+    </phonebook>
+    <phonebook>
+        <id>4</id>
+        <name>김홍수</name>
+        <tel>077 4252 4778</tel>
+        <email>Flores@gmail.com</email>
+        <address>USA</address>
+        <img>images.jpeg</img>
+    </phonebook>
+    <phonebook>
+        <id>5</id>
+        <name>송봉식</name>
+        <tel>077 4252 4778</tel>
+        <email>Flores@gmail.com</email>
+        <address>USA</address>
+        <img>images.jpeg</img>
+    </phonebook>
+    <phonebook>
+        <id>6</id>
+        <name>김봉식</name>
+        <tel>077 4252 4778</tel>
+        <email>Flores@gmail.com</email>
+        <address>USA</address>
+        <img>images.jpeg</img>
+    </phonebook>
+    <phonebook>
+        <id>7</id>
+        <name>황민수</name>
+        <tel>077 4252 4778</tel>
+        <email>Flores@gmail.com</email>
+        <address>USA</address>
+        <img>images.jpeg</img>
+    </phonebook>
+    <phonebook>
+        <id>8</id>
+        <name>박길홍</name>
+        <tel>077 4252 4778</tel>
+        <email>Flores@gmail.com</email>
+        <address>USA</address>
+        <img>images.jpeg</img>
+    </phonebook>
+</phonebooks>

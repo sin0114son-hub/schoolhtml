@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="h1">기본제목입니다</h1>
+</body>
+<script>
+    function test(){alert('tset');}
+    const h1= document.getElementById("h1");
+    //이벤트 처리 <h1 onclick="callfunc()"> => 생성처리
+    h1.addEventListener("click", function test(){alert('click tset');}); //콕 백 함수
+    h1.addEventListener("mouseover",function(){this.style.backgroundColor='red';});
+    h1.addEventListener("mouseout", function(event){
+        event.preventDefault();
+        event.target.style.backgroundColor='red';
+        });
+
+        const body=document.querySelector("body");
+        body.addEventListener("keypress", function(e){
+            console.log("영문알파벳", e.key);
+            console.log("ASCII", e.keyCode);
+            console.log("key영문 대문자", e.code);
+            body.textContent+=e.key;
+            //문제:엔터키를 누르면 body화면 줄바꿈처리
+            body.document.addEventListener("press", function press(){
+                if (e.key === "Enter") {body.textContent+="\n";}
+            })
+        })
+        body.style.whiteSpace="pre-wrap";
+</script>
+</html>

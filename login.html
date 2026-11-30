@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body{
+            /* width: fit-content; */
+            width: 50%;
+            margin: 0 auto;
+        }
+        #wrap{
+            background-color: rgba(104, 101, 101, 0.5);
+            border-radius: 10px;
+            width: 100%;
+            padding-top:10px;
+            padding-left:10px;
+        }
+        #wrap>h3{color:rgba(234, 59, 234, 1)}
+        .loginbox{
+            list-style: none;
+            padding:0;
+        }
+
+        .loginbox>li:nth-child(1)>input{
+            width: 93%;
+            height:30px;
+            background-color: gainsboro;
+            border-radius: 5px;
+        }
+
+        .loginbox input[type="password"]{
+            width: 93%;
+            height:30px;
+            background-color: gainsboro;
+            border-radius: 5px;
+        }
+        .loginbox>li{
+            padding-bottom: 10px;
+        }
+        .loginbox input[type="submit"]{
+            width: 95%;
+            height:30px;
+            background-color: rgba(120, 9, 120,0.5);
+            border-radius: 5px;
+            color:white;
+        }
+    </style>
+    <form action="login_proc.html" method="post">
+    <div id="wrap" class="main_loginwrap">
+        <div id="wrap">
+            <h3>Login</h3>
+            <p>
+                <ul class="loginbox">
+                    <li><input type="email" name="email" id="email" placeholder="Email"></li>
+                    <li><input type="password" name="password" id="password" placeholder="Password"></li>
+                    <li>
+                        <input type="checkbox" name="idsave" id="idsave" checked>아이디 저장하기 
+                        <span><a href="member.html">회원가입</a></span>
+                    </li>
+                    <li><input type="submit" value="Login"></li>
+                </ul>
+            </p>
+        </div>
+    </div>
+    </form>
+</body>
+</html>

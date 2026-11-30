@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>  
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="style.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>동현 페이지</title>
+        <style>
+            body{
+                /*width: fit-content;*/
+                width: 50%;
+                margin: 0 auto;
+                
+            }
+            h3{
+                margin: 0;
+            }
+            p{
+                margin:0;
+                font-size: 10px;
+            }
+            ul>li:nth-child(odd){
+                font-size: 13px;
+            }
+            
+            .wrap{
+                
+                background-color: rgb(164, 164, 164);
+                border-radius: 5px;
+                width: 50%;
+                padding: 20px 40px;
+                margin:0;
+                
+            }
+            #wrap>h3{color:plum}
+
+            .member{
+                list-style: none;
+                padding: 0;
+            }
+            .member input[ type="id"]{
+                width: 93%;
+                height: 20px;
+                background-color: gainsboro;
+                border-radius: 5px;
+            }
+            .member input[ type="button"]{
+                width: 70px;
+                height: 22px; 
+                background-color: rgb(25, 42, 130);
+                border-radius: 5px;
+                color: white;
+                font-size: 10px;
+            }
+            .member input[type="password"],[type="passwordsave"],[type="name"],[type="tel"],[type="date"]{
+                width: 93%;
+                height: 20px;
+                background-color: gainsboro;
+                border-radius: 5px;
+            }
+            .member input[type="Email"]{
+                width: 42%;
+                height: 20px;
+                background-color: gainsboro;
+                border-radius: 5px;
+            }
+            .member>li{
+                padding-bottom: 5px;
+            }
+            .member input[type="submit"],[type="reset"]{
+                display: flex;
+            }
+
+            .but{
+                list-style: none;
+                display: flex;
+                justify-content:space-evenly;
+
+            }
+            
+            .but input[type="submit"] {
+                width: 100%;
+                height: 30px;
+                background-color: rgb(45, 42, 133);
+                border-radius: 5px;
+                color: white;
+
+            }
+            
+            .but input[type="reset"] {
+                width: 100%;
+                height: 30px;
+                background-color: rgb(42, 133, 53);
+                border-radius: 5px;
+                color: white;
+                
+            }
+            .search-box{
+            position: relative;
+            }
+            .inputbox{
+                position: absolute;
+                top:100px;
+                right:49%;
+            }
+            
+        </style>
+    </head>
+    <body>
+        <div class="wrap">
+            <h3>회원가입</h3>
+            <p>회원이 되어 다양한 혜택을 경험해보세요</p>
+            <p>
+                <ul class ="member">
+                    <li>아이디</li>
+                    <li><input type ="id" name="id" id="id" placeholder="아이디 입력"><a class="inputbox"><input type="button" value="중복확인"></a></li>
+                    <li>비밀번호</li>
+                    <li><input type="password" name="password" id="password" placeholder="비밀번호 입력"></li>
+                    <li>비밀번호 확인</li>
+                    <li><input type="passwordsave" name="passwordsave" id="passwordsave" placeholder="비밀번호 재입력"></li>
+                    <li>이름</li>
+                    <li><input type ="name" name="name" id="name" placeholder="이름을 입력해주세요."></li>
+                    <li>전화번호</li>
+                    <li><input type="tel" name="tel" id="tel" placeholder="휴대폰 번호 입력"></li>
+                    <li>이메일 주소</li>
+                    <li><input type="Email" name="Email" id="Email" placeholder="이메일주소">@<input type="Email" name="Email" id="Email" placeholder="gmail.com"></li>
+                    <li>생년월일</li>
+                    <li><input type="date" placeholder="일"></li>
+                </ul>
+                <ul class ="but">
+                    <li><input type="submit" value="가입하기" ></li>
+                    <li><input type="reset" value="가입취소"></li>
+                </ul>    
+                
+            </p>
+        </div>
+    </body>
+</html> 

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+    <style>
+        * { border: 1px solid}
+            span, button {
+                display:
+        }
+    </style>
+</head>
+
+<body>
+    <div> div </div>
+    <span> span </span>
+    <button> button </button>
+    <button> button2 </button>
+    <div> div2 </div>
+    <script>
+        console.log(Math.random())
+        console.log(Math.random())
+        console.log(Math.floor(Math.random()))
+        console.log(Math.floor(Math.random()*16777215))
+        console.log(Math.floor(Math.random()*16777215).toString())
+        let color="#" + Math.floor(Math.random()*16777215).toString()
+        let div=document.querySelector("div")
+        div.style.borderColor=color
+        console.log(document.querySelectorAll("*"))
+        document.querySelectorAll("*").forEach(
+            tag => {
+                let color="#" + Math.floor(Math.random()*16777215).toString()
+                tag.style.borderColor=color
+            }
+        );
+        document.querySelector("html").style.borderColor="red"
+        document.getElementsByTagName("body")[0].style.borderColor="orange"
+    </script>
+</body>
+
+</html>

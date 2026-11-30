@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>동현 페이지</title>
+    <style>
+        :root{
+            --font-size:16px;
+            --text-color1:#f0ecec;
+            --text-color: black;
+            --bg-color:#f5f6fa;
+        }
+        *{box-sizing: border-box;}
+
+        html, body{
+            min-height: 100%;
+        }
+
+        body{
+            min-height:100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+            font-size: var(--font-size);
+            color:var(--text-color);
+            background:var(--bg-color);
+
+        }
+        
+        h1{
+            font-size:25px;
+            margin:20px;
+        }
+
+        h2{
+            font-size: 15px;
+        }
+        h4{
+            font-size: 30px;
+            color: rgb(249, 245, 245);
+        }
+
+        p1{
+            color: rgb(249, 245, 245);
+            font-size:20px;
+            margin:20px;
+        }
+        h1,h2,h3,p{
+            margin-top:5px;
+
+        }
+        a{  
+            
+            font-size: 10px;
+            background: #bfc9ff;
+            padding: 20px 20px ;
+            text-decoration:none;
+            color:black;
+            
+        }
+
+        button{
+            cursor:pointer;
+            padding: 5px;
+            border:#f5f6fa;
+            font-size: 15px;
+            color: rgb(236, 222, 222);
+            background: rgba(7, 7, 249, 0.767);
+        }
+
+        button:hover{
+            opacity: 0.8;
+        }
+
+        .header{
+            font-size: 10px;
+            background: #243380;
+            padding: 10px 10px;
+            text-align: center;
+        }
+        .header > h2 {color: white;}
+
+        .header, .main, .footer{
+            padding:20px;
+        }
+        .main{
+            flex: 1;
+        }
+        .menu{
+            display:flex;
+            justify-content: center;
+            gap: 20px;
+            font-size: 1px;
+
+        }
+
+        .cards{
+            display: inline;
+            gap:50px;
+        }
+
+        .card{
+            width:1700px;
+            margin: 20px;
+            border: 1px solid grey;
+            border-radius: 10px;
+            background-color: rgb(254, 249, 249);
+            padding: 12px;
+            box-shadow: 0 5px 5px #88797910;
+        }
+
+        .card:hover{
+            background-color: rgba(219, 208, 208, 0.702);
+            color:rgb(241, 240, 240);
+        }
+
+        .footer{
+            background: #6135e7;
+            color:white;
+            text-align:center;
+        }
+        .footer > div {
+            margin: 0 auto;
+        }
+
+        .footer p {
+            margin-bottom: 1;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h4> 행복한 학교 </h4>
+        <p1> 꿈과 희망을 키우는 학교 </p1>
+    </header>
+    <main class="main">
+        <nav class="menu">
+            <a href="#">학교소개</a>
+            <a href="#">공지사항</a>
+            <a href="#">교육활동</a>
+            <a href="">학생마당</a>
+        </nav>
+        <h1>학교 소식</h1>
+         <p>우리 학교의 다양한 소식을 확인하세요.</p>
+
+         <section class="cards">
+            <article class ="card">
+                <h3>공지사항</h3>
+                <h2>2026학년도 학교 행사 안내</h2>
+                <button>자세히 보기</button>
+            </article>
+            <article class ="card">
+                <h3>교육활동</h3>
+                <h2>학생들의 다양한 체험활동을 소개합니다.</h2>
+                <button>자세히 보기</button>
+            </article>
+            <article class ="card">
+                <h3>학생마당</h3>
+                <h2>학생들의 작품과 활동을 확인하세요.</h2>
+                <button>자세히 보기</button>
+            </article>
+            <div>
+            <h2>학교 검색</h2>
+            <input type="text" placeholder="검색어를 입력하세요">
+            <button>검색</button>
+           </div>
+         </section>
+    </main>
+    <footer class="footer">
+        <div>
+            <p>행복한 학교</p>
+            <p>주소: 경기도 행복시 학교로 100</p>
+            <p>Copyright 2026. All Right Reserved</p>
+        </div>
+        
+    </footer>
+</body>
+</html>

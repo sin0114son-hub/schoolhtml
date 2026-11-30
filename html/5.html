@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>동현 페이지</title>
+    <style>
+        div{
+            border: 1px solid red;
+            /*letter-spacing: 5px;*/
+            word-spacing:3px;   
+            line-height:2;
+            margin-bottom: 2px;
+
+
+            /* 한칸을 넘어갈 경우 감싸지 않는다.
+            감싸지 않는다는 것은 border를 글자가 넘쳐난다. 
+            박스에 글자가 넘쳐나는것이 기본값
+            */
+            white-space: nowrap;
+        /*  박스가 넘쳐나는 글은 글이 넘쳐나지 않게 숨긴다*/
+            overflow: hidden;        
+        /*  기사내용에서 제목과 글이 있을경우
+        제목이 길면 넘쳐나는 문제가 발생 */
+            text-overflow: ellipsis;
+        
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+        사랑을 잃고 나는 쓰네 <br>
+        잘 있거라, 짧았던 밤들아 <br>
+        창밖을 떠돌던 겨울 안개들아 <br>
+        아무것도 모르던 촛불들아, 잘 있거라 <br>
+        공포를 기다리던 흰 종이들아 <br>
+        망설임을 대신하던 눈물들아 <br>
+        잘 있거라, 더 이상 내 것이 아닌 열망들아 <br>
+        장님처럼 나 이제 더듬거리며 문을 잠그네 <br>
+        가엾은 내 사랑 빈집에 갇혔네 <br>
+    </div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="page('login.html')">로그인 페이지 로드하기</button>
+    <button onclick="page('member.html')">회원가입 페이지 로드하기</button>
+    <div id="recv"></div>
+    <script>
+        function page(url){
+        /*
+        1. 통신 객체를 생성(도구)
+        2. 도구를 이용하여 연결하기 전에 설정,함수설정
+        3. 설정이 완료 된 후 보내기(실행)
+    
+        */
+       //1. 통신 객체를 생성(도구)
+        xhr=new XMLHttpRequest();
+        console.log(xhr);
+        //2. 도구를 이용하여 연결하기 전에 설정,함수설정
+        xhr.open("GET", "../" + url);
+
+        //3. 설정이 완료된 후 보내기(실행)
+        xhr.send();
+        //도착할 때 어떻게 처리할 것인가?(이벤트처리)
+        //onreadystatechange
+        xhr.onreadystatechange=function(){
+            //데이터를 수신하고 div에 수신받은 데이터를 입력한다
+            console.log(xhr.responseText);
+            let recv=document.getElementById("recv");
+            recv.innerHTML=xhr.responseText;
+        }
+
+        /*
+        xhr=new XMLHttpRequest();
+        console.log(xhr);
+        함수정의
+        function alram(msg){
+            alert('안녕하세요.');
+        }
+        함수호출
+        newalram();*/
+        }
+    </script>
+</body>
+</html>

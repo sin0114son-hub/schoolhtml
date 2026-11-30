@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>동현 페이지</title>
+    <style>
+        /*{box-sizing: border-box};*/
+
+        .menu {
+            border: 1px solid red;
+        }
+        .main {
+            border: 1px solid red;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: space-between;
+            flex-direction: row;
+        }
+        .li {
+            border:1px solid gray;
+            padding:12px 8px;
+            /*텍스트 정렬은 자신에 태그에서*/
+            text-align: center;
+        }
+        .li:hover{
+            background-color: gray;
+            
+        }
+        @media(max-width:1024px) {  
+            .main{
+                flex-direction: row;
+            }
+        }
+        @media(max-width:768px) {
+            .main{
+                flex-direction: column;
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <p></p>
+    <div class ="menu"> 
+        <ul class="main">
+            <li class="li">학교소개</li>
+            <li class="li">학습안내</li>
+            <li class="li">방과후 안내</li>
+            <li class="li">게시판</li>
+        </ul>
+    </div>
+
+
+
+</body>
+</html>

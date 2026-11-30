@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="div1" class="div1" name="div1" id="div" onclick="" style="border: 1px solid red; background-color:rgb(47, 0, 255);">
+        <input type="text" name="" id="id" value="hongildong" ><br>
+        <input type="text" name="" id="id" value="hongildong" ><br>
+    </div>
+    <script>
+        /*readonly , disabled*/
+        
+        obj=document.getElementById("div1");
+        obj.textContent="div에 입력";
+        obj.innerText="<h1>div에 Text입력</h1>";
+        obj.innerHTML="<h1>div에 html입력</h1>";
+        obj.style.border="5px solid blue";
+        obj.style.color="yellow";
+        obj.style.backgroundcolor="navy";
+        obj.onclick='location.href="1.html"';
+        obj.hidden=false;
+        obj.readOnly=true;
+        obj.disabled=true;
+        arrobj=document.getElementsByTagName("html");
+        console.log(arrobj);
+        //tagname으로 엘릴먼트를 가져올때 ElementCollaction:배열
+        for(i=0;i<arrobj.length;i++){
+            console.log(arrobj[i]);
+        }
+        //nodelist의 집합
+        arrobj2=document.querySelectorALL("html");
+        console.log(arrobj2);
+        for(i=0;i<arrobj2.length;i++){
+            console.log(arrobj2[i]);
+        }
+        //차이첨은 반복문 종류: form for,, of, forEach()
+        //nodelist는 모두 사용가능, Collaction은 forEach 사용불가
+        /*
+        document.getElementsByClassName()
+        document.getElementsByName()
+        document.getElementsByTagName()
+        */
+
+
+    </script>
+</body>
+</html>
